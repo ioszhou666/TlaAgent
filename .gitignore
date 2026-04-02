@@ -1,0 +1,16 @@
+# Local secrets
+.env
+
+# Runtime outputs
+log/
+memory/episodic_memory.jsonl
+memory/semantic_memory.json
+memory/long_term_memory.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local tooling
+.codex

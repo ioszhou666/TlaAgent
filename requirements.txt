@@ -1,0 +1,4 @@
+# Optional runtime dependencies.
+# Install when using the LangGraph workflow engine:
+#   pip install -r requirements.txt
+langgraph>=0.2.40
